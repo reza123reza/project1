@@ -77,7 +77,8 @@ jupyter notebook insurance_complete.ipynb
 - scikit-learn
 
 ## نویسنده
-پروژه درس یادگیری ماشین
+رضا صفری فروشانی
+
 
 ## لایسنس
 MIT
